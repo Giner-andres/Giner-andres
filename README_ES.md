@@ -50,4 +50,4 @@ Selección de proyectos propios desarrollados con datos reales y enfoque en impa
 ## 📫 ¿Conversamos?
 
 Abierto a oportunidades como **Analista de Datos / BI** (remoto, híbrido o presencial — Colombia/LatAm y Brasil).  
-Puedes contactarme a través de **[LinkedIn](https://www.linkedin.com/in/giner-andres-lozano-hernandez-06a03714b)** o por correo en **giner1895@gmail.com**.
+Puedes contactarme a través de **[LinkedIn](https://www.linkedin.com/in/giner-andres)** o por correo en **giner1895@gmail.com**.
