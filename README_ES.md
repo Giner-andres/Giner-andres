@@ -10,7 +10,7 @@
 
 Transformo datos brutos y fuentes no estructuradas en **arquitecturas analíticas escalables, dashboards ejecutivos y recomendaciones estratégicas de negocio**. Con formación en Administración y especializaciones en Data Warehouse, BI e Ingeniería del Conocimiento, combino visión corporativa con ejecución técnica end-to-end (ETL, modelado relacional, UI/UX y Data Storytelling).
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giner-andres-lozano-hernandez-06a03714b)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giner-andres)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:giner1895@gmail.com)
 
 ---
