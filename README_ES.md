@@ -41,10 +41,9 @@ Selección de proyectos propios desarrollados con datos reales y enfoque en impa
 
 | Proyecto | Sector | Stack Principal | Solución Desarrollada |
 | :--- | :--- | :--- | :--- |
+| [**🛢️ Dashboard Ejecutivo de Producción (Ecopetrol)**](https://github.com/Giner-andres/ecopetrol-production-analytics) | Energía / Oil & Gas | Python, Power BI, DAX, Figma | Análisis consolidado y desempeño regional de producción orientado al seguimiento operativo y toma de decisiones ejecutivas. |
 | [**✈️ Aviation Radar Analytics**](https://github.com/Giner-andres/aviation-radar-analytics) | Aviación | Python, API REST, MySQL, Power BI, Figma | Pipeline end-to-end consumiendo datos en tiempo real de OpenSky API, carga relacional en MySQL y dashboard ejecutivo de tráfico aéreo. |
-| [**🛢️ Dashboard Ejecutivo de Producción (Ecopetrol)**](https://github.com/Giner-andres/ecopetrol-production-analytics) *(En publicación)* | Energía / Oil & Gas | Python, Power BI, DAX, Figma | Análisis consolidado y desempeño regional de producción orientado al seguimiento operativo y toma de decisiones ejecutivas. |
 | [**📊 Operacional Azul Linhas Aéreas**](https://github.com/Giner-andres/azul-operational-analytics) | Aviación / RI | Power Query (M), Power BI, DAX | ETL sobre datos públicos oficiales (2017–2025) y análisis de indicadores sectoriales clave (PRASK, RASK, ASK, CASK y consumo). |
-
 ---
 
 ## 📫 ¿Conversamos?
